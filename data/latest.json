@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-23T10:34:46.164233+09:00",
-  "count": 0,
+  "generated_at": "2026-12-24T10:41:53.715593+09:00",
+  "count": 1,
   "new": {
-    "regular": [],
+    "regular": [
+      {
+        "house_manage_no": "2026000651",
+        "house_nm": "영등포자이 디그니티(조합원 취소분)",
+        "cnstrct_entrps_nm": "지에스건설 주식회사",
+        "hssply_adres": "서울특별시 영등포구 양평동1가 265-1 일원",
+        "tot_suply_hshldco": 4,
+        "rcept_bgnde": "2027-01-04",
+        "rcept_endde": "2027-01-06",
+        "przwner_presnatn_de": "2027-01-12",
+        "cntrct_cncls_bgnde": "2027-01-25",
+        "cntrct_cncls_endde": "2027-01-27",
+        "mdhs_telno": "0220520180",
+        "pblanc_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+        "rcrit_pblanc_de": "2026-12-23",
+        "units": [
+          {
+            "house_ty": "084.9087A",
+            "suply_ar": "112.9362",
+            "lttot_top_amount": "239400",
+            "suply_hshldco": 1,
+            "spsply_hshldco": 0,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "084.8353B",
+            "suply_ar": "113.2574",
+            "lttot_top_amount": "234600",
+            "suply_hshldco": 1,
+            "spsply_hshldco": 0,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          }
+        ]
+      }
+    ],
     "remndr": []
   },
   "rcept_today": {
