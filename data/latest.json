@@ -1,37 +1,207 @@
 {
-  "generated_at": "2026-12-24T10:41:53.715593+09:00",
-  "count": 1,
+  "generated_at": "2026-12-25T10:34:40.994550+09:00",
+  "count": 2,
   "new": {
     "regular": [
       {
-        "house_manage_no": "2026000651",
-        "house_nm": "영등포자이 디그니티(조합원 취소분)",
-        "cnstrct_entrps_nm": "지에스건설 주식회사",
-        "hssply_adres": "서울특별시 영등포구 양평동1가 265-1 일원",
-        "tot_suply_hshldco": 4,
+        "house_manage_no": "2026000652",
+        "house_nm": "서대문포레스트힐 중앙하이츠",
+        "cnstrct_entrps_nm": "씨에이이앤씨 주식회사",
+        "hssply_adres": "서울특별시 서대문구 홍은동 322-1 일원",
+        "tot_suply_hshldco": 77,
         "rcept_bgnde": "2027-01-04",
-        "rcept_endde": "2027-01-06",
-        "przwner_presnatn_de": "2027-01-12",
+        "rcept_endde": "2027-01-07",
+        "przwner_presnatn_de": "2027-01-13",
         "cntrct_cncls_bgnde": "2027-01-25",
         "cntrct_cncls_endde": "2027-01-27",
-        "mdhs_telno": "0220520180",
-        "pblanc_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
-        "rcrit_pblanc_de": "2026-12-23",
+        "mdhs_telno": "18996730",
+        "pblanc_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+        "rcrit_pblanc_de": "2026-12-24",
         "units": [
           {
-            "house_ty": "084.9087A",
-            "suply_ar": "112.9362",
-            "lttot_top_amount": "239400",
+            "house_ty": "073.0879C",
+            "suply_ar": "91.2233",
+            "lttot_top_amount": "115600",
+            "suply_hshldco": 2,
+            "spsply_hshldco": 1,
+            "nwwds_hshldco": 1,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "073.0211D",
+            "suply_ar": "90.9406",
+            "lttot_top_amount": "112200",
+            "suply_hshldco": 2,
+            "spsply_hshldco": 3,
+            "nwwds_hshldco": 1,
+            "lfe_frst_hshldco": 1
+          },
+          {
+            "house_ty": "073.1482H",
+            "suply_ar": "91.0863",
+            "lttot_top_amount": "117100",
+            "suply_hshldco": 2,
+            "spsply_hshldco": 1,
+            "nwwds_hshldco": 1,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "073.0879P",
+            "suply_ar": "91.2233",
+            "lttot_top_amount": "135400",
+            "suply_hshldco": 2,
+            "spsply_hshldco": 0,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "079.0764F",
+            "suply_ar": "98.2581",
+            "lttot_top_amount": "115100",
+            "suply_hshldco": 3,
+            "spsply_hshldco": 4,
+            "nwwds_hshldco": 1,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "079.0764P",
+            "suply_ar": "98.2581",
+            "lttot_top_amount": "138700",
             "suply_hshldco": 1,
             "spsply_hshldco": 0,
             "nwwds_hshldco": 0,
             "lfe_frst_hshldco": 0
           },
           {
-            "house_ty": "084.8353B",
-            "suply_ar": "113.2574",
-            "lttot_top_amount": "234600",
-            "suply_hshldco": 1,
+            "house_ty": "084.9768E",
+            "suply_ar": "105.2847",
+            "lttot_top_amount": "129700",
+            "suply_hshldco": 4,
+            "spsply_hshldco": 12,
+            "nwwds_hshldco": 3,
+            "lfe_frst_hshldco": 2
+          },
+          {
+            "house_ty": "084.9768P",
+            "suply_ar": "105.2847",
+            "lttot_top_amount": "156200",
+            "suply_hshldco": 2,
+            "spsply_hshldco": 0,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          }
+        ]
+      },
+      {
+        "house_manage_no": "2026000608",
+        "house_nm": "디에이치 반포124",
+        "cnstrct_entrps_nm": "현대건설(주)",
+        "hssply_adres": "서울특별시 서초구 반포동 810번지 일대",
+        "tot_suply_hshldco": 1801,
+        "rcept_bgnde": "2027-01-04",
+        "rcept_endde": "2027-01-07",
+        "przwner_presnatn_de": "2027-01-13",
+        "cntrct_cncls_bgnde": "2027-01-30",
+        "cntrct_cncls_endde": "2027-02-13",
+        "mdhs_telno": "0266776080",
+        "pblanc_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+        "rcrit_pblanc_de": "2026-12-24",
+        "units": [
+          {
+            "house_ty": "080.7200A",
+            "suply_ar": "107.9700",
+            "lttot_top_amount": "321360",
+            "suply_hshldco": 3,
+            "spsply_hshldco": 2,
+            "nwwds_hshldco": 1,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "080.6200B",
+            "suply_ar": "108.3900",
+            "lttot_top_amount": "319330",
+            "suply_hshldco": 9,
+            "spsply_hshldco": 9,
+            "nwwds_hshldco": 3,
+            "lfe_frst_hshldco": 1
+          },
+          {
+            "house_ty": "084.9800A",
+            "suply_ar": "113.0700",
+            "lttot_top_amount": "346790",
+            "suply_hshldco": 231,
+            "spsply_hshldco": 281,
+            "nwwds_hshldco": 77,
+            "lfe_frst_hshldco": 36
+          },
+          {
+            "house_ty": "084.9900B",
+            "suply_ar": "114.5000",
+            "lttot_top_amount": "347710",
+            "suply_hshldco": 368,
+            "spsply_hshldco": 453,
+            "nwwds_hshldco": 122,
+            "lfe_frst_hshldco": 57
+          },
+          {
+            "house_ty": "084.9600C",
+            "suply_ar": "114.1800",
+            "lttot_top_amount": "345020",
+            "suply_hshldco": 13,
+            "spsply_hshldco": 12,
+            "nwwds_hshldco": 4,
+            "lfe_frst_hshldco": 2
+          },
+          {
+            "house_ty": "099.9800A",
+            "suply_ar": "133.3300",
+            "lttot_top_amount": "400900",
+            "suply_hshldco": 71,
+            "spsply_hshldco": 10,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "114.9200A",
+            "suply_ar": "152.1400",
+            "lttot_top_amount": "429870",
+            "suply_hshldco": 8,
+            "spsply_hshldco": 0,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "114.9700B",
+            "suply_ar": "154.7000",
+            "lttot_top_amount": "453460",
+            "suply_hshldco": 26,
+            "spsply_hshldco": 5,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "114.9800C",
+            "suply_ar": "153.8600",
+            "lttot_top_amount": "423110",
+            "suply_hshldco": 4,
+            "spsply_hshldco": 0,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "130.9600A",
+            "suply_ar": "173.8600",
+            "lttot_top_amount": "480780",
+            "suply_hshldco": 10,
+            "spsply_hshldco": 2,
+            "nwwds_hshldco": 0,
+            "lfe_frst_hshldco": 0
+          },
+          {
+            "house_ty": "130.8900C",
+            "suply_ar": "173.8300",
+            "lttot_top_amount": "472820",
+            "suply_hshldco": 5,
             "spsply_hshldco": 0,
             "nwwds_hshldco": 0,
             "lfe_frst_hshldco": 0
